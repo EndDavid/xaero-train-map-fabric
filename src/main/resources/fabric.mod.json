@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "xaerotrainmap",
+	"version": "${version}",
+	"name": "Xaero Train Map",
+	"description": "Displays Create's train network on Xaero's World Map, just like JourneyMap.",
+	"authors": [
+		"1Foxy2",
+		"EndDavid (Fabric port)"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/xaero-train-map",
+		"sources": "https://github.com/1foxy2/xaero-train-map"
+	},
+	"license": "MIT",
+	"icon": "assets/xaerotrainmap/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.foxy.xaerotrainmap.XaeroTrainMap"
+		],
+		"client": [
+			"net.foxy.xaerotrainmap.client.XaeroTrainMapClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "xaerotrainmap.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"minecraft": "~1.18.2",
+		"java": ">=17",
+		"fabric-api": "*",
+		"create": "*"
+	},
+	"suggests": {
+		"xaeroworldmap": "*"
+	}
+}

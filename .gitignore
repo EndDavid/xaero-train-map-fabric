@@ -1,0 +1,9 @@
+_refs/
+.gradle/
+build/
+out/
+run/
+.idea/
+*.iml
+_widgets_preview.png
+_testserver/

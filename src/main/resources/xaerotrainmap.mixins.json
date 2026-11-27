@@ -1,0 +1,13 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "net.foxy.xaerotrainmap.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": [
+		"GuiMapMixin",
+		"ScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

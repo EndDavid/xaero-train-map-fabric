@@ -1,0 +1,13 @@
+{
+	"xaerotrainmap.train_map.toggle": "切换列车地图",
+	"xaerotrainmap.train_map.train_owned_by": "所有者：%s",
+	"xaerotrainmap.train_map.conductor_missing": "缺少列车员",
+	"xaerotrainmap.train_map.derailed": "已脱轨",
+	"xaerotrainmap.train_map.schedule_interrupted": "时刻表已中断",
+	"xaerotrainmap.train_map.player_controlled": "玩家手动驾驶",
+	"xaerotrainmap.train_map.train_at_station": "停靠在 %s",
+	"xaerotrainmap.train_map.train_moving_to_station": "正前往 %s（%s 米）",
+	"xaerotrainmap.train_map.waiting_at_signal": "正在等待信号灯",
+	"xaerotrainmap.train_map.for_other_train": "正在等待 %s",
+	"xaerotrainmap.train_map.section_reserved": "区间已被其他列车占用"
+}

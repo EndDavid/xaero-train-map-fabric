@@ -1,0 +1,13 @@
+{
+	"xaerotrainmap.train_map.toggle": "Toggle train map",
+	"xaerotrainmap.train_map.train_owned_by": "Owned by %s",
+	"xaerotrainmap.train_map.conductor_missing": "Missing a conductor",
+	"xaerotrainmap.train_map.derailed": "Derailed",
+	"xaerotrainmap.train_map.schedule_interrupted": "Schedule interrupted",
+	"xaerotrainmap.train_map.player_controlled": "Player controlled",
+	"xaerotrainmap.train_map.train_at_station": "At station %s",
+	"xaerotrainmap.train_map.train_moving_to_station": "Moving to %s (%sm)",
+	"xaerotrainmap.train_map.waiting_at_signal": "Waiting at signal",
+	"xaerotrainmap.train_map.for_other_train": "Waiting for %s",
+	"xaerotrainmap.train_map.section_reserved": "Section reserved by another train"
+}
